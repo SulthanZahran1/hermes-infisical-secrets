@@ -1,0 +1,5 @@
+name: infisical
+version: "0.1.0"
+description: "Infisical secret source plugin for Hermes Agent. Resolves secrets from Infisical Cloud (or self-hosted) at process startup using the infisical CLI. Supports mapped mode (explicit VAR→secret bindings) and bulk mode (inject an entire environment)."
+author: "Sulthan Zahran"
+hooks: []
