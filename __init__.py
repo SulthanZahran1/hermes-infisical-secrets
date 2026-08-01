@@ -206,7 +206,7 @@ def _run_infisical_secrets(
 
     Raises RuntimeError on any failure.
     """
-    argv: List[str] = [str(binary), "secrets", f"--env={env}", "--format=json"]
+    argv: List[str] = [str(binary), "secrets", f"--env={env}", "--output=json"]
     if project_config_dir:
         argv.append(f"--project-config-dir={project_config_dir}")
 
